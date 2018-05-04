@@ -1,0 +1,3 @@
+Welcome to the VEF-Lokaverkefni wiki!
+4.5.2018
+Náða að klára að gera lagalista, Skráningarform fyrir miðasölu og aðdáendarklúbb, staðsetningu á korti fyrir tónleikana og smá um fyrirtækið.
