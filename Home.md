@@ -4,4 +4,4 @@ Welcome to the VEF-Lokaverkefni wiki!
 Náða að klára að gera lagalista, Skráningarform fyrir miðasölu og aðdáendarklúbb, staðsetningu á korti fyrir tónleikana og smá um fyrirtækið.
 
 6.5.2018
-Setti inn "efst á síðu" hnapp, breytti valmynd yfir á íslensku. Var búinn að setja inn valmynd og youtube video breyta stærð youtube myndbanda í samræmi við skjástærð
+Setti inn "efst á síðu" hnapp, breytti valmynd yfir á íslensku. Var búinn að setja inn valmynd ,youtube video og dagsrá, breyta stærð youtube myndbanda í samræmi við skjástærð
