@@ -5,3 +5,6 @@ Náða að klára að gera lagalista, Skráningarform fyrir miðasölu og aðdá
 
 6.5.2018
 Setti inn "efst á síðu" hnapp, breytti valmynd yfir á íslensku. Var búinn að setja inn valmynd ,youtube video og dagsrá, breyta stærð youtube myndbanda í samræmi við skjástærð
+
+7.5.2018
+animation á header og breytt eftir skjástærð
