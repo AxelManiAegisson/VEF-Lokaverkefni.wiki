@@ -8,3 +8,6 @@ Setti inn "efst á síðu" hnapp, breytti valmynd yfir á íslensku. Var búinn 
 
 7.5.2018
 animation á header og breytt eftir skjástærð
+
+8.5.2018
+vefsíða sett í docs möppu
