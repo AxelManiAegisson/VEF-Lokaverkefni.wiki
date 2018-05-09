@@ -11,3 +11,6 @@ animation á header og breytt eftir skjástærð
 
 8.5.2018
 vefsíða sett í docs möppu, firmamerki sett í browser tab
+
+9.5.2018
+dagskrá sett í töflu
