@@ -13,4 +13,4 @@ animation á header og breytt eftir skjástærð
 vefsíða sett í docs möppu, firmamerki sett í browser tab
 
 9.5.2018
-dagskrá sett í töflu
+dagskrá sett í töflu, scss to css, firmamerki sett background í header.
